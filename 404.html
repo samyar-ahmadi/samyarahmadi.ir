@@ -1,0 +1,48 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>صفحه پیدا نشد · Page not found</title><meta name="description" content="The address you were looking for does not exist or has moved."><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#F3F0E8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#24272B" media="(prefers-color-scheme: dark)"><script>try{var t=localStorage.getItem('sa-theme');if(t&&t!=='system')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script><link rel="stylesheet" href="/css/site.css"><link rel="icon" href="/img/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/img/favicon.ico"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Samyar Ahmadi"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="robots" content="noindex"></head><body><main class="nf sa-page"><a class="brand" href="/" aria-label="Samyar Ahmadi"><span class="sa-logo sa-logo--fa "><img class="logo-light" src="/img/samyar-header-fa-light.svg" alt="سامیار احمدی" width="253" height="40"><img class="logo-dark" src="/img/samyar-header-fa-dark.svg" alt="سامیار احمدی" width="253" height="40"></span></a><div class="nf-term" dir="ltr" lang="en"><p><span class="sa-prompt">$</span> cd <span id="miss">/…</span></p><p class="nf-err">bash: cd: No such file or directory · 404</p><p><span class="sa-prompt">$</span> cd ~<i class="sa-spark"></i></p></div><section class="nf-b" lang="fa" dir="rtl"><h1>صفحه پیدا نشد</h1><p class="sa-muted">نشانی‌ای که دنبالش بودی وجود ندارد یا جابه‌جا شده است.</p></section><section class="nf-b" lang="en" dir="ltr"><h1>Page not found</h1><p class="sa-muted">The address you were looking for does not exist or has moved.</p></section><div class="cta"><a class="sa-btn sa-btn--primary" href="/" lang="fa"><svg class="bi" aria-hidden="true" focusable="false" stroke-width="1.75" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /> </svg><span>خانه</span></a><a class="sa-btn sa-btn--secondary" href="/en/" lang="en"><svg class="bi" aria-hidden="true" focusable="false" stroke-width="1.75" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" > <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /> </svg><span>Home</span></a></div></main><script id="sadata" type="application/json">{"lang": "fa", "copied": "کپی شد", "console": "سامیار احمدی · توسعه‌دهنده‌ی وب · samyar.ahmadi85@gmail.com"}</script><script>
+(function(){
+var root=document.documentElement,G=JSON.parse(document.getElementById('sadata').textContent),fa=G.lang==='fa';
+/* theme */
+var segs=[].slice.call(document.querySelectorAll('[data-t]'));
+function setT(t){if(t==='system')root.removeAttribute('data-theme');else root.setAttribute('data-theme',t);
+ segs.forEach(function(b){if(b.closest('.sa-seg'))b.setAttribute('aria-pressed',String(b.dataset.t===t))});try{localStorage.setItem('sa-theme',t)}catch(e){}}
+segs.forEach(function(b){b.addEventListener('click',function(){setT(b.dataset.t)})});try{var s=localStorage.getItem('sa-theme');if(s)setT(s)}catch(e){}
+/* copy buttons */
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var sp=b.querySelector('span'),lab=sp.textContent;
+ function ok(){sp.textContent=G.copied;b.classList.add('done');setTimeout(function(){sp.textContent=lab;b.classList.remove('done')},1600)}
+ try{navigator.clipboard.writeText(b.dataset.copy).then(ok,function(){})}catch(e){}})});
+/* command palette: / or Ctrl/Cmd+K; also the mobile menu */
+var dlg=document.getElementById('pal');
+if(dlg&&dlg.showModal){var q=document.getElementById('pal-q'),items=[].slice.call(dlg.querySelectorAll('.pal-i')),heads=[].slice.call(dlg.querySelectorAll('.pal-g')),
+ empty=dlg.querySelector('.pal-empty'),act=-1;
+ function norm(s){return s.toLowerCase().replace(/[\u200c\s]+/g,' ').replace(/ي/g,'ی').replace(/ك/g,'ک')}
+ function vis(){return items.filter(function(x){return !x.hidden})}
+ function setAct(n){var v=vis();items.forEach(function(x){x.classList.remove('on');x.removeAttribute('aria-selected')});
+  if(!v.length){act=-1;return}act=(n+v.length)%v.length;v[act].classList.add('on');v[act].setAttribute('aria-selected','true');v[act].scrollIntoView({block:'nearest'})}
+ function filter(){var s=norm(q.value.trim());items.forEach(function(x){x.hidden=s&&norm(x.textContent).indexOf(s)<0});
+  heads.forEach(function(h){var n=h.nextElementSibling,any=false;while(n&&!n.classList.contains('pal-g')){if(!n.hidden)any=true;n=n.nextElementSibling}h.hidden=!any});
+  empty.hidden=vis().length>0;setAct(0)}
+ function open(){if(dlg.open)return;q.value='';filter();dlg.showModal();q.focus()}
+ function close(){if(dlg.open)dlg.close()}
+ document.querySelectorAll('[data-pal]').forEach(function(b){b.addEventListener('click',open)});
+ dlg.querySelector('[data-close]').addEventListener('click',close);
+ dlg.addEventListener('click',function(ev){if(ev.target===dlg)close();var it=ev.target.closest('.pal-i');if(it)setTimeout(close,0)});
+ q.addEventListener('input',filter);
+ q.addEventListener('keydown',function(ev){if(ev.key==='ArrowDown'){ev.preventDefault();setAct(act+1)}else if(ev.key==='ArrowUp'){ev.preventDefault();setAct(act-1)}
+  else if(ev.key==='Enter'){var v=vis();if(v[act]){ev.preventDefault();v[act].click()}}});
+ document.addEventListener('keydown',function(ev){var tg=ev.target,typing=tg&&(tg.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName));
+  if((ev.key==='k'||ev.key==='K')&&(ev.metaKey||ev.ctrlKey)){ev.preventDefault();dlg.open?close():open()}
+  else if(ev.key==='/'&&!typing&&!dlg.open){ev.preventDefault();open()}})}
+/* 404: show the missing path */
+var miss=document.getElementById('miss');if(miss)miss.textContent=decodeURIComponent(location.pathname);
+/* installable app (PWA), quietly: offline copy through the service worker; no install banner or prompt. */
+window.addEventListener('beforeinstallprompt',function(ev){ev.preventDefault()});
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)&&document.querySelector('link[rel="manifest"]'))
+ window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
+/* active navigation item: small orange triangle (home page sections) */
+var navs=[].slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+if(navs.length&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){var a=navs.filter(function(x){return x.getAttribute('href')==='#'+en.target.id})[0];if(a)a.classList.toggle('on',en.isIntersecting)})},{rootMargin:'-45% 0px -50% 0px'});
+navs.forEach(function(a){var s=document.getElementById(a.getAttribute('href').slice(1));if(s)io.observe(s)})}
+/* a note for whoever opens the console */
+try{console.log('%c'+(fa?'سامیار احمدی':'Samyar Ahmadi')+'%c ▍\n'+G.console,'font:800 18px system-ui;color:#F06B3C','color:#A8431F;font:800 18px system-ui')}catch(e){}
+})();
+</script></body></html>
